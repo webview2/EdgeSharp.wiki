@@ -8,9 +8,9 @@ Getting Started
 
 Resource handling - How files are loaded
 * [Introduction](Resource-Handling)
-* [Host To Folder Mapping](Home)
-* [Local and External Resource Mapping](Home)
-* [OWIN/ASP.NET Core](Home)
+* [Host To Folder Mapping](Host-To-Folder-Mapping)
+* [Local and External Resource Mapping](Local-and-External-Resource-Mapping)
+* [OWIN/ASP.NET Core](OWIN-ASP.NET-Core)
 
 Networking - How requests are made
 * [Introduction](Home)
