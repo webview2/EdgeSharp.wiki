@@ -19,7 +19,7 @@ Inter-process Communication (IPC)
 * [Registering Custom Request Scheme Handlers](Registering-Custom-Request-Scheme-Handlers)
 
 Customizing and Extending EdgeSharp
-* [Introduction](How-Dependency-Injectio-Works)
+* [Introduction](Customizing-and-Extending-EdgeSharp)
 
 EdgeSharp Samples
 * [Win32 Samples](Win32-Samples)
