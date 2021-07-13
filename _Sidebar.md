@@ -11,7 +11,6 @@ Resource handling - How files are loaded
 * [Host To Folder Mapping](Home)
 * [Local and External Resource Mapping](Home)
 * [OWIN/ASP.NET Core](Home)
-* [Registering Custom Resource Scheme Handlers](Home)
 
 Networking - How requests are made
 * [Introduction](Home)
