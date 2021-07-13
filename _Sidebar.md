@@ -12,23 +12,23 @@ Resource handling - How files are loaded
 * [Local and External Resource Mapping](Local-and-External-Resource-Mapping)
 * [OWIN/ASP.NET Core](OWIN-ASP.NET-Core)
 
-Networking - How requests are made
-* [Introduction](Home)
-* [Action Controllers](Home)
-* [Registering Url Schemes](Home)
-* [Registering Custom Request Scheme Handlers](Home)
+Inter-process Communication (IPC)
+* [Introduction](Inter-process-Communication-(IPC))
+* [Action Controllers](Action-Controllers)
+* [Registering Url Schemes](Registering-Url-Schemes)
+* [Registering Custom Request Scheme Handlers](Registering-Custom-Request-Scheme-Handlers)
 
 Customizing and Extending EdgeSharp
-* [How Dependency Injection Works](Home)
+* [Introduction](How-Dependency-Injectio-Works)
 
 EdgeSharp Samples
-* [Win32 Samples](Home)
-* [WinForm Samples](Home)
-* [Wpf Samples](Home)
-* [Angular-React-Vue](Home)
-* [Blazor](Home)
+* [Win32 Samples](Win32-Samples)
+* [WinForm Samples](WinForm-Samples)
+* [Wpf Samples](Wpf-Samples)
+* [Angular-React-Vue](Angular-React-Vue)
+* [Blazor](Blazor)
 
 Debugging
-* [Enabling DevTools](Home)
-* [Logging](Home)
+* [Enabling DevTools](Enabling-DevTools)
+* [Logging](Logging)
 
