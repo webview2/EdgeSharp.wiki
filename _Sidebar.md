@@ -2,12 +2,12 @@
 * [Wiki Home](Home)
 
 Getting Started
-* [Create new Project from Scratch](Home)
-* [Configuration](Home)
-* [WebView2 Configuration](Home)
+* [Create new Project from Scratch](Create-new-Project-From-Scratch)
+* [Configuration](Configuration)
+* [WebView2 Configuration](WebView2-Configuration)
 
 Resource handling - How files are loaded
-* [Introduction](Home)
+* [Introduction](Resource-Handling)
 * [Host To Folder Mapping](Home)
 * [Local and External Resource Mapping](Home)
 * [OWIN/ASP.NET Core](Home)
