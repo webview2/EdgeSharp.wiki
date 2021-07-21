@@ -14,9 +14,14 @@ Resource handling - How files are loaded
 
 Inter-process Communication (IPC)
 * [Introduction](Inter-process-Communication-(IPC))
+* [AddHostObjectToScript](AddHostObjectToScript)
+* [PostWebMessage](PostWebMessage)
+* [Ajax XHR](Ajax-XHR)
 * [Action Controllers](Action-Controllers)
-* [Registering Url Schemes](Registering-Url-Schemes)
+* [Creating & Registering Host Objects](Creating-Registering-Host-Objects)
+* [Creating & Registering Script Executors](Creating-Registering-Script-Executors)
 * [Registering Custom Request Scheme Handlers](Registering-Custom-Request-Scheme-Handlers)
+
 
 Customizing and Extending EdgeSharp
 * [Introduction](Customizing-and-Extending-EdgeSharp)
