@@ -19,7 +19,7 @@ Inter-process Communication (IPC)
 * [Ajax XHR](Ajax-XHR)
 * [Action Controllers](Action-Controllers)
 * [Creating & Registering Host Objects](Creating-Registering-Host-Objects)
-* [Creating & Registering Script Executors](Creating-Registering-Script-Executors)
+* [Creating & Registering PostWebMessage Script Promise](Creating-Registering-Script-Executors)
 * [Registering Custom Request Scheme Handlers](Registering-Custom-Request-Scheme-Handlers)
 
 
