@@ -88,7 +88,7 @@ config.UrlSchemes.Add(actionScheme);
  
 ## Make The Request
 
-Using the default schecme ("http", "edgesharp.com") to call the action HelloWorld in HelloWorldActionController above.
+Using the default scheme ("http", "edgesharp.com") to call the action HelloWorld in HelloWorldActionController above.
 
 ````javascript
 axios.get('http://edgesharp.com/helloworld')
